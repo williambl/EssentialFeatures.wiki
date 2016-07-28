@@ -1,1 +1,3 @@
-* Viewed Block ![viewed block crafting recipe](http://anti-quark.net/images/viewedBlockCraft.png)
+* Viewed Block 
+
+![viewed block crafting recipe](http://anti-quark.net/images/viewedBlockCraft.png)
